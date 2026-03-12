@@ -1,0 +1,31 @@
+
+title: Cloud Native Learning Hub
+theme: just-the-docs
+search_enabled: true
+color_scheme: dark
+logo: assets/logo.png
+url: https://yourusername.github.io/kloud-native-learning
+nav_external_links:
+  - name: GitHub Repo
+    url: https://github.com/yourusername/kloud-native-learning
+just_the_docs:
+  navigation:
+    - title: Kubernetes
+      children:
+        - docs/Kubernetes/introduction.md
+        - docs/Kubernetes/architecture.md
+        - docs/Kubernetes/kubeadm-install.md
+        - docs/Kubernetes/networking.md
+    - title: DevOps
+      children:
+        - docs/DevOps/ci-cd.md
+        - docs/DevOps/gitops.md
+    - title: AI Tools
+      children:
+        - docs/AI-Tools/runai.md
+        - docs/AI-Tools/gpu-operator.md
+    - title: Labs
+      children:
+        - docs/Labs/metallb.md
+        - docs/Labs/ingress.md
+        - docs/Labs/vcluster.md
